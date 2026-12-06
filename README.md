@@ -66,7 +66,7 @@
 
 ### Humor Receh Mas-Mas Palugada yang tiap hari di ruang Server :
 <!-- JOKE:START -->
-> *"What is a dying programmer's last program?  Goodbye, world!"*
+> *"Hey, wanna hear a joke?  Parsing HTML with regex."*
 <!-- JOKE:END -->
 
 </div>
