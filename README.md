@@ -66,7 +66,7 @@
 
 ### Humor Receh Mas-Mas Palugada yang tiap hari di ruang Server :
 <!-- JOKE:START -->
-> *"A SQL statement walks into a bar and sees two tables. It approaches, and asks "may I join you?""*
+> *"How can you tell an extroverted programmer?  He looks at YOUR shoes when he's talking."*
 <!-- JOKE:END -->
 
 </div>
