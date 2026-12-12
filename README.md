@@ -66,7 +66,7 @@
 
 ### Humor Receh Mas-Mas Palugada yang tiap hari di ruang Server :
 <!-- JOKE:START -->
-> *"How can you tell an extroverted programmer?  He looks at YOUR shoes when he's talking."*
+> *"There are only 10 kinds of people in this world: those who know binary and those who don't."*
 <!-- JOKE:END -->
 
 </div>
