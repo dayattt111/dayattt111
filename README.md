@@ -66,7 +66,7 @@
 
 ### Humor Receh Mas-Mas Palugada yang tiap hari di ruang Server :
 <!-- JOKE:START -->
-> *"There are only 10 kinds of people in this world: those who know binary and those who don't."*
+> *"A SQL statement walks into a bar and sees two tables. It approaches, and asks "may I join you?""*
 <!-- JOKE:END -->
 
 </div>
