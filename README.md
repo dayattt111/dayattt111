@@ -66,7 +66,7 @@
 
 ### Humor Receh Mas-Mas Palugada yang tiap hari di ruang Server :
 <!-- JOKE:START -->
-> *"Why did the Python programmer not respond to the foreign mails he got?  Because his interpreter was busy collecting garbage."*
+> *"// This line doesn't actually do anything, but the code stops working when I delete it."*
 <!-- JOKE:END -->
 
 </div>
