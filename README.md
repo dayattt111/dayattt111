@@ -66,7 +66,7 @@
 
 ### Humor Receh Mas-Mas Palugada yang tiap hari di ruang Server :
 <!-- JOKE:START -->
-> *"// This line doesn't actually do anything, but the code stops working when I delete it."*
+> *"The generation of random numbers is too important to be left to chance."*
 <!-- JOKE:END -->
 
 </div>
