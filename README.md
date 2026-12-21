@@ -66,7 +66,7 @@
 
 ### Humor Receh Mas-Mas Palugada yang tiap hari di ruang Server :
 <!-- JOKE:START -->
-> *"What is the most used language in programming?  Profanity."*
+> *"Programming is 10% science, 20% ingenuity, and 70% getting the ingenuity to work with the science."*
 <!-- JOKE:END -->
 
 </div>
