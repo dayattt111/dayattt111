@@ -66,7 +66,7 @@
 
 ### Humor Receh Mas-Mas Palugada yang tiap hari di ruang Server :
 <!-- JOKE:START -->
-> *"What do you call a developer who doesn't comment code?  A developer."*
+> *"How do you tell HTML from HTML5? - Try it out in Internet Explorer - Did it work? - No? - It's HTML5."*
 <!-- JOKE:END -->
 
 </div>
