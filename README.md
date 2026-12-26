@@ -66,7 +66,7 @@
 
 ### Humor Receh Mas-Mas Palugada yang tiap hari di ruang Server :
 <!-- JOKE:START -->
-> *"How do you tell HTML from HTML5? - Try it out in Internet Explorer - Did it work? - No? - It's HTML5."*
+> *"Debugging is like being the detective in a crime movie where you're also the murderer at the same time."*
 <!-- JOKE:END -->
 
 </div>
