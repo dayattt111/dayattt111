@@ -66,7 +66,7 @@
 
 ### Humor Receh Mas-Mas Palugada yang tiap hari di ruang Server :
 <!-- JOKE:START -->
-> *"What do you call a developer who doesn't comment code?  A developer."*
+> *"Why are Assembly programmers always soaking wet?  They work below C-level."*
 <!-- JOKE:END -->
 
 </div>
