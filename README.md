@@ -66,7 +66,7 @@
 
 ### Humor Receh Mas-Mas Palugada yang tiap hari di ruang Server :
 <!-- JOKE:START -->
-> *"Why are Assembly programmers always soaking wet?  They work below C-level."*
+> *"Debugging: Removing the needles from the haystack."*
 <!-- JOKE:END -->
 
 </div>
