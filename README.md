@@ -66,7 +66,7 @@
 
 ### Humor Receh Mas-Mas Palugada yang tiap hari di ruang Server :
 <!-- JOKE:START -->
-> *"Why did the Python data scientist get arrested at customs?  She was caught trying to import pandas!"*
+> *"Why are Assembly programmers always soaking wet?  They work below C-level."*
 <!-- JOKE:END -->
 
 </div>
