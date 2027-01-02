@@ -66,7 +66,7 @@
 
 ### Humor Receh Mas-Mas Palugada yang tiap hari di ruang Server :
 <!-- JOKE:START -->
-> *"Why does no one like SQLrillex?  He keeps dropping the database."*
+> *"Why are modern programming languages so materialistic?  Because they are object-oriented."*
 <!-- JOKE:END -->
 
 </div>
